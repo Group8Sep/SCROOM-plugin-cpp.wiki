@@ -1,4 +1,4 @@
-# Changes during migration (Only done for Scroom and not Canon plugin)
+# Changes during migration CPP plugin
 * Replace size_request by get_preferred_width/height
     - Found nothing
 * Replace GdkRegion by cairo_region_t
