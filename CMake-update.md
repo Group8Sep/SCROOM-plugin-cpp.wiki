@@ -11,3 +11,5 @@ Until now, the build process was centered around autoconf
 * The shared spsep libary is located in the incorrect path `cmake-build-debug/plugins/sep/` instead of `cmake-build-debug/scroom/lib/`. 
 This blocks the loading of the library
 * The spsep-test is also being built in the path `cmake-build-debug/plugins/sep/`. This possibly prevents the tests from being executed.
+
+[[/img/SEP-plugin-path.png|Plugin path]]
