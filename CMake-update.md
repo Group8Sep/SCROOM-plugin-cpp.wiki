@@ -6,6 +6,7 @@ Until now, the build process was centered around autoconf.
 The most recent progress can be tracked on the [CMake-build branch](https://github.com/Group8Sep/SCROOM-plugin-cpp/tree/CMake-build)
 
 ## Current state (10-05-2021)
+* **NOTE:** Run/debug configurations are set up with the env variables SCROOM-plugin-cpp\cmake-build-debug\scroom\ENVIRONMENT
 ### Functioning
 * Cmake builds, and includes both the scroom and sep plugin folders
 * SEP tests are also being built correctly
