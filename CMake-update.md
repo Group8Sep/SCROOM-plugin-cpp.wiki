@@ -1,7 +1,9 @@
 #CMake update
 ## Introduction
-Updating the Canon Production Printing plugins to cmake-based buildsystem
-Until now, the build process was centered around autoconf
+Updating the Canon Production Printing plugins to cmake-based buildsystem.
+Until now, the build process was centered around autoconf.
+
+The most recent progress can be tracked on the [CMake-build branch](https://github.com/Group8Sep/SCROOM-plugin-cpp/tree/CMake-build)
 
 ## Current state (10-05-2021)
 ### Functioning
